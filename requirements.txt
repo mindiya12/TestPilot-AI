@@ -1,0 +1,22 @@
+# LangGraph and LangChain
+langgraph
+langchain-core
+langchain-groq
+
+# Groq API client
+groq
+
+# Browser automation
+playwright
+
+# Testing and reporting
+pytest
+pytest-asyncio
+allure-pytest
+
+# UI
+streamlit
+
+# Utilities
+python-dotenv
+pydantic

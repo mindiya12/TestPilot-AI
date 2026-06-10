@@ -1,0 +1,31 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Testing and reports
+allure-results/
+.allure/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated test files (created at runtime by Executor)
+tmp/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,17 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+allure-results/
+tmp/
+.git/
+.github/
+test_day*.py
+generated_tests_preview.py
+README.md
+*.md
+.vscode/
+.idea/
